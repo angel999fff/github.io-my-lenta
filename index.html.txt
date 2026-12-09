@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ночная Лента — Анонимный чат и знакомства после полуночи</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключаем современный шрифт Inter -->
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Канвас для падающих снежинок на фоне -->
+    <canvas id="snowCanvas"></canvas>
+
+    <!-- Декоративные неоновые пятна на фоне -->
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+
+    <div class="wrapper">
+        <!-- Шапка -->
+        <header class="header">
+            <div class="logo">
+                <span class="pulse-dot"></span> НОЧНАЯ ЛЕНТА
+            </div>
+            <!-- ССЫЛКА №1 -->
+            <a href="https://ВАШ-САЙТ.RU" class="btn-outline" target="_blank" rel="noopener noreferrer">
+                Войти в эфир
+            </a>
+        </header>
+
+        <!-- Главный экран (Лид-магнит) -->
+        <main class="hero">
+            <div class="badge">
+                🔥 Сейчас онлайн: <span id="online-count">418</span> чел. не спят
+            </div>
+
+            <h1>Не спится?<br>Залетай в <span class="gradient-text">Ночную Ленту</span></h1>
+            
+            <p class="subtitle">
+                Закрытый поток живого общения, случайных встреч и откровенных диалогов с теми, кто онлайн прямо сейчас. Без анкет и долгого ожидания.
+            </p>
+
+            <!-- ГЛАВНАЯ КНОПКА ПЕРЕХОДА (ССЫЛКА №2) -->
+            <div class="cta-group">
+                <a href="https://ВАШ-САЙТ.RU" class="btn-primary" target="_blank" rel="noopener noreferrer">
+                    <span>Открыть ночную ленту</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <span class="micro-text">Бесплатный доступ • 18+</span>
+            </div>
+
+            <!-- Превью-карточка (имитация живой ленты для вовлечения) -->
+            <div class="feed-preview glass-card">
+                <div class="feed-header">
+                    <span>Прямой эфир • 02:14</span>
+                    <span class="live-tag">LIVE</span>
+                </div>
+                
+                <div class="message-item">
+                    <div class="avatar av-1">А</div>
+                    <div class="msg-content">
+                        <div class="msg-name">Алина, 23 <span>• 2 км от тебя</span></div>
+                        <div class="msg-text">Кто тоже не спит и хочет поболтать обо всем? ☕️🌙</div>
+                    </div>
+                </div>
+
+                <div class="message-item">
+                    <div class="avatar av-2">М</div>
+                    <div class="msg-content">
+                        <div class="msg-name">Макс, 26 <span>• В сети</span></div>
+                        <div class="msg-text">Погнали кататься по ночному городу, музыка с меня 🎧</div>
+                    </div>
+                </div>
+
+                <div class="blur-overlay">
+                    <p>Еще 40+ новых сообщений в ленте</p>
+                    <!-- ССЫЛКА №3 -->
+                    <a href="https://ВАШ-САЙТ.RU" class="btn-small" target="_blank" rel="noopener noreferrer">
+                        Читать и ответить →
+                    </a>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
